@@ -1,0 +1,28 @@
+name: Bug report / Ошибка
+description: Report a reproducible problem / Сообщить об ошибке
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Mod version, Horizon build and OS / Версия мода, сборка Horizon и ОС
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Game mode / Режим
+      options:
+        - Single player / Одиночная игра
+        - Multiplayer / Сетевая игра
+        - Build or launch / Сборка или запуск
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps, expected result and actual result / Шаги, ожидаемый и фактический результат
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log excerpt / Фрагмент журнала
+      description: Remove secrets, usernames and local paths. Удалите ключи, имена пользователей и личные пути.
