@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" shape-rendering="crispEdges" role="img"><title>HorizonModLab</title>
+<g transform="translate(0 0) scale(16)">
+<path fill="#0b172e" d="M0 0h32v32h-32Z"/>
+<path fill="#aaffeb" d="M5 7h5v18h-5Z"/>
+<path fill="#aaffeb" d="M22 7h5v18h-5Z"/>
+<path fill="#edfffa" d="M5 7h5v2h-5Z"/>
+<path fill="#edfffa" d="M22 7h5v2h-5Z"/>
+<path fill="#40bec3" d="M5 21h5v4h-5Z"/>
+<path fill="#40bec3" d="M22 21h5v4h-5Z"/>
+<path fill="#abffed" d="M10 16h12v3h-12Z"/>
+<path fill="#4ed6c4" d="M10 18h12v1h-12Z"/>
+<path fill="#ff935e" d="M12 13h8v2h-8Z"/>
+<path fill="#ffc570" d="M13 11h6v2h-6Z"/>
+<path fill="#fff1af" d="M14 10h4v1h-4Z"/>
+<path fill="#ffb567" d="M13 20h6v1h-6Z"/>
+<path fill="#ff935e" d="M15 22h3v1h-3Z"/>
+<path fill="#ffffd8" d="M16 6h3v1h-3Z"/>
+<path fill="#ffffd8" d="M17 5h1v3h-1Z"/>
+<path fill="#60c7b9" d="M12 7h1v1h-1Z"/>
+<path fill="#60c7b9" d="M20 9h1v1h-1Z"/>
+</g>
+</svg>
